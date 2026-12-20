@@ -51,4 +51,3 @@ for (const post of posts) {
 
 mkdirSync(OUTPUT_DIR, { recursive: true });
 copyFileSync(manifestPath, join(OUTPUT_DIR, 'POSTS.json'));
-console.log(`ok: ${posts.length} post(s) from @${account} copied to ${OUTPUT_DIR}/POSTS.json`);
