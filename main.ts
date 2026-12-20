@@ -14,6 +14,8 @@ import { join } from 'node:path';
 
 const BOT_DIR = process.env.MAKEFUN_BOT_DIR ?? '/bot';
 const OUTPUT_DIR = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
+// Only canonical x.com status URLs pass; twitter.com aliases are rejected
+// here so the manifest the grader copies is unambiguous.
 const STATUS_URL = /^https:\/\/x\.com\/([A-Za-z0-9_]+)\/status\/(\d+)$/;
 
 function fail(message: string): never {
